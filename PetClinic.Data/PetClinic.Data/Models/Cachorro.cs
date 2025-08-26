@@ -1,0 +1,14 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace PetClinic.Models
+{
+    public class Cachorro
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+        public string Raca { get; set; } = string.Empty;
+    }
+}
